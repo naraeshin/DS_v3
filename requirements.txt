@@ -1,6 +1,4 @@
-io
-math
+plotly
 numpy
 pandas
 streamlit
-matplotlib
